@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VitaCore – Daily Essential Vitamins</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero">
+  <h1>VitaCore Daily Vitamins</h1>
+  <p>One simple capsule. All the nutrients your body needs.</p>
+<a href="checkout.html" class="btn">Buy Now</a>
+</header>
+
+<section class="container">
+  <div class="card">
+    <h2>Why VitaCore?</h2>
+    <p>A premium daily vitamin formula designed to boost your energy, immunity and focus.</p>
+
+    <div class="grid">
+      <div class="box">⚡ Boost Energy</div>
+      <div class="box">🛡 Strong Immunity</div>
+      <div class="box">🧠 Better Focus</div>
+      <div class="box">💪 Healthy Body</div>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+
+  <div class="card product">
+    <img src="vitamin.jpg" class="product-img">
+    <h2>Feel The Difference In 7 Days</h2>
+    <p>Our advanced vitamin formula feeds your body with 23 essential nutrients.</p>
+  </div>
+
+  <div class="card">
+    <h2>Are You Feeling…</h2>
+    <div class="grid">
+      <div class="box">😴 Tired all the time?</div>
+      <div class="box">🤒 Getting sick often?</div>
+      <div class="box">🧠 Can't focus?</div>
+      <div class="box">💤 Poor sleep?</div>
+    </div>
+  </div>
+
+  <div class="card highlight">
+    <h2>VitaCore Is The Solution</h2>
+    <p>One capsule per day gives your body everything it needs.</p>
+  </div>
+
+  <div class="card offer">
+    <h2>Special Launch Offer</h2>
+    <p class="price">$19 <span>$39</span></p>
+    <p>Free Shipping – Limited Time</p>
+   <a href="checkout.html" class="btn">Buy Now</a>
+  </div>
+
+</section>
+
+<section class="container">
+
+  <div class="card">
+    <h2>What Our Customers Say</h2>
+
+    <div class="grid">
+      <div class="box">⭐️⭐️⭐️⭐️⭐️ <br>“I feel more energetic in just 5 days.” <br><b>— Sarah M.</b></div>
+      <div class="box">⭐️⭐️⭐️⭐️⭐️ <br>“My focus and sleep improved a lot.” <br><b>— Emily R.</b></div>
+      <div class="box">⭐️⭐️⭐️⭐️⭐️ <br>“Best vitamin I’ve ever tried.” <br><b>— Jessica L.</b></div>
+    </div>
+  </div>
+
+  <div class="card guarantee">
+    <h2>30-Day Money Back Guarantee</h2>
+    <p>If you are not satisfied, we refund your money. No questions asked.</p>
+  </div>
+
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <p><b>How many capsules per day?</b><br>Only 1 capsule daily.</p><br>
+    <p><b>Is it safe?</b><br>Yes, made in certified labs.</p><br>
+    <p><b>When will I feel results?</b><br>Most users feel results in 5–7 days.</p>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <p>© 2025 VitaCore. All Rights Reserved.</p>
+</footer>
+
+<div class="sticky-buy">
+  <span>$19 – Free Shipping</span>
+  <a href="#" class="btn">Buy Now</a>
+</div>
+
+<div class="countdown">
+  <span>🔥 Offer ends in: </span>
+  <span id="timer"></span>
+</div>
+
+<script>
+let time = 1800;
+setInterval(()=>{
+  let m = Math.floor(time/60);
+  let s = time%60;
+  document.getElementById("timer").innerHTML = m + "m " + s + "s";
+  time--;
+},1000);
+</script>
+
+<section class="container">
+
+<div class="card highlight">
+<h2>Ready To Launch Your Product?</h2>
+<p>Click below to order your landing page on Kwork.</p>
+<a href="https://kwork.com/user/ProWebSolutions" class="btn big">Order On Kwork</a>
+</div>
+
+</section>
+
+<script>
+const items = document.querySelectorAll('.card,.box');
+
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+},{threshold:0.2});
+
+items.forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
